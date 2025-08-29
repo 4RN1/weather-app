@@ -1,4 +1,5 @@
 # 📌Weather App 
+
 # 📖 Overview
 Hello! I built a simple yet visually appealing Weather App.
 Usage is very easy — just type your desired city, and it will show the current weather of that city.
@@ -16,24 +17,11 @@ The app fetches weather information using a Weather API key.
 - CSS3 (with modern styling and flexbox)
 - JavaScript (DOM manipulation, async/await, fetch API)
 
-
-📂 Project Structure 
-
-weather-app/
-│
-├─ index.html
-├─ style.css
-├─ script.js
-└─ README.md
-
-
 🎮 How to Play / Use
 - Open the app in a browser.
 - Type the name of the city in the input field.
 - Click the Search button.
 - See the current temperature, weather condition, and icon update dynamically.
-
-
 
 Add image or gif
 ⚡ Future Improvements
